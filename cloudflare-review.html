@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloudflare Review: Deploying Websites and Apps on the Free Plan | TechSomalia</title>
+<meta name="description" content="A Cloudflare review from a developer who deploys websites, apps and systems on the free plan: what is included, the limits and who it suits.">
+<link rel="canonical" href="https://www.techsomalia.com/cloudflare-review.html">
+<link rel="icon" href="./techsomalia-logo.png">
+<style>
+body{margin:0;background:#0f1b2d;color:#f2eee6;font:18px/1.7 system-ui,sans-serif}
+article{max-width:700px;margin:auto;padding:32px 20px 64px}
+a{color:#ff7a66}
+h1,h2{font-family:Georgia,serif;line-height:1.25}
+h2{margin-top:2em}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #2c3c55;vertical-align:top}
+figure{margin:24px 0}
+img{max-width:100%;height:auto;border-radius:8px}
+.meta,figcaption{color:#aab6ca;font-size:15px}
+</style>
+</head>
+<body>
+<article>
+<p><a href="./index.html">TechSomalia</a> / <a href="./blog.html">Blog</a></p>
+<h1>Cloudflare review: deploying my websites and systems on the free plan</h1>
+<p class="meta">By Mohamed Ahmed Ali, December 2026</p>
+
+<p>I use Cloudflare to deploy the websites, applications and systems that I build. I use the free plan, so this review looks at Cloudflare from the point of view of a developer who wants to put real work online without a hosting bill.</p>
+
+<h2>The short verdict</h2>
+<p>Cloudflare is a strong first choice for websites and small applications. Static sites can be hosted at no cost, and there is room to add server code later. Before you build a busy system on it, learn the limits below.</p>
+
+<!-- SCREENSHOT: ka saar calaamadaha comment-ka marka sawirku diyaar yahay
+<figure>
+  <img src="./cloudflare-1.png" alt="DESCRIBE THE SCREENSHOT">
+  <figcaption>ONE OF MY PROJECTS IN THE CLOUDFLARE DASHBOARD</figcaption>
+</figure>
+-->
+
+<h2>Why I use it</h2>
+<p>The main attraction for me is that I can deploy my work for free. When you are learning, testing an idea or launching a first version, a monthly hosting bill can stop you before you start. The free plan removes that barrier.</p>
+
+<h2>What the free plan includes</h2>
+<table>
+<tr><th>Feature</th><th>Free plan</th></tr>
+<tr><td>Static file requests</td><td>Free and unlimited</td></tr>
+<tr><td>Pages builds</td><td>500 per month, one at a time</td></tr>
+<tr><td>Server code (Workers and Pages Functions)</td><td>100,000 requests per day</td></tr>
+<tr><td>CPU time for server code</td><td>10 ms per request</td></tr>
+<tr><td>Files per Pages site</td><td>20,000, up to 25 MiB each</td></tr>
+</table>
+<p class="meta">Checked December 2026. See Cloudflare’s <a href="https://developers.cloudflare.com/pages/platform/limits/">current limits</a>.</p>
+
+<h2>Where the limits matter</h2>
+<p>“Free” does not mean unlimited. A portfolio, blog or business website made of static files fits comfortably. A system that handles logins, database queries or an API runs server code, and that is counted. After 100,000 requests in a day, further server requests fail until the limit resets. Heavy processing can also exceed the CPU allowance.</p>
+<p>The paid Workers plan starts at $5 per month, which is worth planning for before real users depend on your system.</p>
+
+<h2>Pros and cons</h2>
+<h3>Pros</h3>
+<ul>
+<li>No cost to deploy and host static websites.</li>
+<li>Custom domains are supported on the free plan.</li>
+<li>Server code can be added to the same project.</li>
+</ul>
+<h3>Cons</h3>
+<ul>
+<li>Daily and CPU limits apply to server code.</li>
+<li>Monthly build limits matter if you publish very often.</li>
+<li>Beginners may need time to learn the difference between Pages and Workers.</li>
+</ul>
+
+<h2>Who should use it?</h2>
+<p>I suggest Cloudflare to students, freelancers and developers who want to get a website or first version online at low cost. If your system needs long-running processing or traditional PHP hosting, compare other options first.</p>
+
+<p class="meta">Disclosure: the links in this review are not affiliate links.</p>
+<p><a href="./chatgpt-review.html">Read my ChatGPT review</a></p>
+</article>
+</body>
+</html>

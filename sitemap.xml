@@ -21,9 +21,6 @@
 <loc>https://www.techsomalia.com/dataAnalysis.html</loc>
 </url>
 <url>
-<loc>https://www.techsomalia.com/developer.html</loc>
-</url>
-<url>
 <loc>https://www.techsomalia.com/frontendvsbackend.html</loc>
 </url>
 <url>
@@ -203,7 +200,7 @@
 <loc>https://www.techsomalia.com/payoneer.html</loc>
 </url>
 <url>
-<loc>https://www.techsomalia.com/Partnerstack.html</loc>
+<loc>https://www.techsomalia.com/partnerstack.html</loc>
 </url>
 <url>
 <loc>https://www.techsomalia.com/fiver.html</loc>
@@ -214,4 +211,5 @@
 <!-- <url>
 <loc>https://www.techsomalia.com/</loc>
 </url> -->
+  <url><loc>https://www.techsomalia.com/for-partners.html</loc></url>
 </urlset>
